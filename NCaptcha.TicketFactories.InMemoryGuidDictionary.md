@@ -1,0 +1,3 @@
+[`NCaptcha.TicketFactories.InMemoryGuidDictionary`](./NCaptcha.TicketFactories.InMemoryGuidDictionary) is a library in this repository. Its full name and package id on nuget.org is `Nololiyt.Captcha.TicketFactories.InMemoryGuidDictionary`.
+
+This library provides a ticket factory, which use `Guid.NewGuid().ToString("N")` to produce tickets and use a `ConcurrentDictionary<Guid, DateTime>` to record the tickets and their expiry time.
