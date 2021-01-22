@@ -8,4 +8,4 @@ For clients, it is used in this way:
 5. Use the ticket to access other actions.
 
 So, the implementions shouldP:
-* Generate the captcha and save its answer with its id in `GenerateNewAsync(CancellationToken)`. To make it flexible, the work of saving should be delegated to a (`ICaptchaAnswerSaver`)[./ICaptchaAnswerSaver].
+* Generate the captcha and save its answer with its id in `GenerateNewAsync(CancellationToken)`. To make it flexible, the work of saving should be delegated to a [`ICaptchaAnswerSaver`](./ICaptchaAnswerSaver).
