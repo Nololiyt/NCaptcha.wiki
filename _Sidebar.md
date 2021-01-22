@@ -14,5 +14,5 @@
 - [`NCaptcha.TicketFactories.InMemoryGuidDictionary`](./NCaptcha.TicketFactories.InMemoryGuidDictionary)
 - [`NCaptcha.AnswerSavers.InMemoryGuidDictionary`](./NCaptcha.AnswerSavers.InMemoryGuidDictionary)
 
-## Custom Extensions
-- [Custom Extensions](./Custom-Extensions)
+## Third-Party Extensions
+- [Third-Party Extensions](./Third-Party-Extensions)
