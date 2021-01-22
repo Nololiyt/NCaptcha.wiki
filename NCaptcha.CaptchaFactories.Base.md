@@ -1,0 +1,3 @@
+[`NCaptcha.CaptchaFactories.Base`](./NCaptcha.CaptchaFactories.Base) is a library in this repository. Its full name and package id on nuget.org is `Nololiyt.Captcha.CaptchaFactories.Base`.
+
+This library provides an abstract class which can help simplify the process of implementing a [`ICaptchaFactory<TCaptchaDisplay, TAnswer>`](./ICaptchaFactory-and-ICaptcha). Actually, it is of little use currently.
