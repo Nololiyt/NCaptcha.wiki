@@ -1,4 +1,4 @@
-`NCaptcha.Interfaces` is the centre library of the whole project.
+[`NCaptcha.Interfaces`](./NCaptcha.Interfaces) is the centre library of the whole project.
 
 With the interfaces, you can put various implementions together, and also create your own implementions as you like.
 
