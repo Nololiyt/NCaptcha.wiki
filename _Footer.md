@@ -1,1 +1,1 @@
-[nololiyt.top](http://nololiyt.top)
+[nololiyt.top](//nololiyt.top)
