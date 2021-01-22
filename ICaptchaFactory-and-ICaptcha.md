@@ -1,4 +1,4 @@
-[`ICaptchaFactory<TCaptchaDisplay, TAnswer>`](./ICaptchaFactory-and-ICaptcha) could produce captcha.
+[`ICaptchaFactory<TCaptchaDisplay, TAnswer>`](./ICaptchaFactory-and-ICaptcha) can produce and verify captcha.
 
 For clients, the captcha factories used in this way:
 1. Invoke `GenerateNewAsync(CancellationToken)` to get a instance of `ICaptcha<TCaptchaDisplay>`, which has two properties called `Id` and `Display`.
