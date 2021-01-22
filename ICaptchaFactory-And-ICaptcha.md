@@ -5,3 +5,7 @@ For clients, it is used in this way:
 2. Record the `Id` and show the `Display` to the human user in a specific way.
 3. Get the answer of the human user.
 4. Invoke `VerifyAndGetTicketAsync(string, TAnswer, CancellationToken)`, send the recorded id and the human's answer to verify it, then a `string` ticket will be received (or, if the user entered it wrongly, the client may retry the process above).
+5. Use the ticket to access other actions.
+
+So, the implementions shouldP:
+* Generate the captcha and save its answer with its id in `GenerateNewAsync(CancellationToken)`. To make it flexible, the work of saving should be delegated to a (`ICaptchaAnswerSaver`)[./ICaptchaAnswerSaver].
