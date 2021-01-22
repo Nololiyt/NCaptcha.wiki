@@ -1,4 +1,4 @@
-[`NCaptcha.Interfaces`](./NCaptcha.Interfaces) is the centre library of the whole project.
+[`NCaptcha.Interfaces`](./NCaptcha.Interfaces) is the centre library of the whole library (group). Its full name and package id on nuget.org is `Nololiyt.Captcha.Interfaces`.
 
 With the interfaces, you can put various implementions together, and also create your own implementions as you like.
 
