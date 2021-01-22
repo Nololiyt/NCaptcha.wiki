@@ -1,4 +1,4 @@
-`ICaptchaFactory<TCaptchaDisplay, TAnswer>` could produce captcha.
+[`ICaptchaFactory<TCaptchaDisplay, TAnswer>`](./ICaptchaFactory-and-ICaptcha) could produce captcha.
 
 For clients, it is used in this way:
 1. Invoke `GenerateNewAsync(CancellationToken)` to get a instance of `ICaptcha<TCaptchaDisplay>`, which has two properties called `Id` and `Display`.
@@ -8,4 +8,5 @@ For clients, it is used in this way:
 5. Use the ticket to access other actions.
 
 So, the implementions shouldP:
-* Generate the captcha and save its answer with its id in `GenerateNewAsync(CancellationToken)`. To make it flexible, the work of saving should be delegated to a [`ICaptchaAnswerSaver`](./ICaptchaAnswerSaver).
+* Generate the captcha and save its answer with its id in `GenerateNewAsync(CancellationToken)`. To make it flexible, the saving process should be delegated to a [`ICaptchaAnswerSaver<TAnswer>`](./ICaptchaAnswerSaver).
+* Verify the captcha and produce a ticket in `VerifyAndGetTicketAsync(string, TAnswer, CancellationToken)`. To make it flexible, the ticket producing and saving process should be delegated to a [`ITicketFactory`](./ITicketFactory).
