@@ -1,6 +1,6 @@
 **Welcome to the `NCaptcha` wiki!**
 
-***`NCaptcha` - a library to check whether the user is a living person or a computer.***
+***`NCaptcha` - `Nololiyt.Captcha` - a library (group) to check whether the user is a living person or a computer.***
 
 ***
 
