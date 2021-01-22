@@ -7,6 +7,4 @@ NCaptcha is built against .NET 5, and the support for lower versions is not cons
 
 ***
 
-The library `NCaptcha.Interfaces` is the centre of the whole project.
-
 Check the sidebar to know more.
