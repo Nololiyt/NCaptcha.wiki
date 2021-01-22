@@ -2,4 +2,4 @@
 
 This library depends on [`NCaptcha.CaptchaFactories.Base`](./NCaptcha.CaptchaFactories.Base).
 
-This library contains an classical implementation of captcha factory, which can draw pictures of characters. The characters in the picture is deformed and there will be extra strokes drawn so the characters are difficult to recognize by computers, while human can easily(?) recognize them.
+This library contains an classical implementation of captcha factory, which can draw pictures of characters. The characters in the picture is deformed, so the characters are difficult to recognize by computers, while human can easily(?) recognize them. There will also be extra strokes to make the recognition more difficult.
