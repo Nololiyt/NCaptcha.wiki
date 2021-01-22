@@ -1,6 +1,5 @@
 # Contents
 - [Home](./)
-- [Introduction](./Introduction)
 
 ## Interfaces
 - [NCaptcha.Interfaces](./NCaptcha.Interfaces)
