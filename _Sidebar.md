@@ -11,6 +11,8 @@
 - [Our Extensions](./Our-Extensions)
 - [`NCaptcha.CaptchaFactories.Base`](./NCaptcha.CaptchaFactories.Base)
 - [`NCaptcha.CaptchaFactories.Image`](./NCaptcha.CaptchaFactories.Image)
+- [`NCaptcha.TicketFactories.InMemoryGuidDictionary`](./NCaptcha.TicketFactories.InMemoryGuidDictionary)
+- [`NCaptcha.AnswerSavers.InMemoryGuidDictionary`](./NCaptcha.AnswerSavers.InMemoryGuidDictionary)
 
 ## Custom Extensions
 - [Custom Extensions](./Custom-Extensions)
