@@ -3,7 +3,7 @@
 
 ## Interfaces
 - [`NCaptcha.Interfaces`](./NCaptcha.Interfaces)
-- [`ICaptchaFactory` And `ICaptcha`](./ICaptchaFactory-And-ICaptcha)
+- [`ICaptchaFactory` and `ICaptcha`](./ICaptchaFactory-and-ICaptcha)
 - [`ICaptchaAnswerSaver`](./ICaptchaAnswerSaver)
 - [`ITicketFactory`](./ITicketFactory)
 
