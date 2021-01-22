@@ -4,7 +4,7 @@ For clients, the captcha factories used in this way:
 1. Invoke `GenerateNewAsync(CancellationToken)` to get a instance of `ICaptcha<TCaptchaDisplay>`, which has two properties called `Id` and `Display`.
 2. Record the `Id` and show the `Display` to the human user in a specific way.
 3. Get the answer of the human user.
-4. Invoke `VerifyAndGetTicketAsync(string, TAnswer, CancellationToken)`, send the recorded id and the human's answer to verify it, then a `string` ticket will be received (or, if the user entered it wrongly, the client may retry the process above).
+4. Invoke `VerifyAndGetTicketAsync(string, TAnswer, CancellationToken)`, send the recorded id and the human's answer to verify it, then a `string` ticket will be received (or, if the user provided a wrong answer, the client may retry the process above).
 5. Use the ticket to access other actions.
 
 So, the implementions should:
