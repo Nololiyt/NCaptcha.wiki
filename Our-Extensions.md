@@ -4,4 +4,4 @@ The others will be in other repositories. They might be more suitable for practi
 
 ***
 
-Extensions are not only implementions but also their extension features. For example, wrap it as an ASP.NET Core middleware.
+Extensions include not only implementions but also other extension features. For example, wrap it as an ASP.NET Core middleware.
