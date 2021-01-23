@@ -4,4 +4,4 @@ It will mostly be used in a [`ICaptchaFactory<TCaptchaDisplay, TAnswer>`](./ICap
 
 `TAnswer` is recommended to be a reference type or a nullable value type, so that `TryGetAsync(string, CancellationToken)` can return `null` to represent that there isn't such an answer or the answer has expired.
 
-We recommend `TryGetAsync(string, CancellationToken)` to make the ticket invalid in the meantime.
+We recommend `TryGetAsync(string, CancellationToken)` to make the answer invalid in the meantime.
