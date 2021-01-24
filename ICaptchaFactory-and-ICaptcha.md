@@ -8,5 +8,5 @@ For clients, the captcha factories used in this way:
 5. Use the ticket to access other actions.
 
 So, the implementions should:
-* Generate the captcha and save its answer with its id in `GenerateNewAsync(CancellationToken)`. To make the system flexible, the saving process is recommended to be delegated to a [`ICaptchaAnswerSaver<TAnswer>`](./ICaptchaAnswerSaver). If there are special needs that couldn't use a [`ICaptchaAnswerSaver<TAnswer>`](./ICaptchaAnswerSaver) to save answers, throw a `NotImplementedException` when `AnswerSaver`'s getter is invoked.
+* Generate the captcha and save its answer with its id in `GenerateNewAsync(CancellationToken)`. To make the system flexible, the saving process is recommended to be delegated to others. For example, `ICaptchaAnswerSaver<TAnswer>` in our [`NCaptcha.CaptchaFactories.Base`](./NCaptcha.CaptchaFactories.Base) just does it.
 * Verify the captcha and produce a ticket in `VerifyAndGetTicketAsync(string, TAnswer, CancellationToken)`. To make the system flexible and make the tickets easier to be verified in other actions, the ticket producing and saving process should be delegated to a [`ITicketFactory`](./ITicketFactory).
