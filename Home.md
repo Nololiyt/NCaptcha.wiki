@@ -7,3 +7,7 @@
 `NCaptcha` is built against .NET 5. The support for lower versions is not considered currently.
 
 Check the sidebar to know more.
+
+***
+
+If you're just going to use it in ASP.NET Core and get tried of reading documents, [`NCaptchaAspNetCore`](//github.com/Nololiyt/NCaptchaAspNetCore/wiki) may help.
