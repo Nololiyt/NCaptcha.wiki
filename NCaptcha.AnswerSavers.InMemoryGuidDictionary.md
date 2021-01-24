@@ -1,3 +1,3 @@
 [`NCaptcha.AnswerSavers.InMemoryGuidDictionary`](./NCaptcha.AnswerSavers.InMemoryGuidDictionary) is a library in this repository. Its full name and package id on nuget.org is `Nololiyt.Captcha.AnswerSavers.InMemoryGuidDictionary`.
 
-This library provides a string answer saver, which use `Guid.NewGuid().ToString("N")` to produce ids and use a `ConcurrentDictionary<Guid, (string, DateTime?)>` to record the answers' ids, the answers and their expiry time.
+This library provides a string answer saver implementing `ICaptchaAnswerSaver<TAnswer>` in [`NCaptcha.CaptchaFactories.Base`](./NCaptcha.CaptchaFactories.Base), which use `Guid.NewGuid().ToString("N")` to produce ids and use a `ConcurrentDictionary<Guid, (string, DateTime?)>` to record the answers' ids, the answers and their expiry time.
