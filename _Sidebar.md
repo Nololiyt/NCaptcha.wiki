@@ -4,7 +4,6 @@
 ## Interfaces
 - [`NCaptcha.Interfaces`](./NCaptcha.Interfaces)
 - [`ICaptchaFactory` and `ICaptcha`](./ICaptchaFactory-and-ICaptcha)
-- [`ICaptchaAnswerSaver`](./ICaptchaAnswerSaver)
 - [`ITicketFactory`](./ITicketFactory)
 
 ## Our Extensions
