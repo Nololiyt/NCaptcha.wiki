@@ -13,6 +13,7 @@ In this current repository:
 - [`NCaptcha.CaptchaFactories.Image`](./NCaptcha.CaptchaFactories.Image)
 - [`NCaptcha.TicketFactories.InMemoryGuidDictionary`](./NCaptcha.TicketFactories.InMemoryGuidDictionary)
 - [`NCaptcha.AnswerSavers.InMemoryGuidDictionary`](./NCaptcha.AnswerSavers.InMemoryGuidDictionary)
+
 In other repositories:
 - [`NCaptchaRedis`](//github.com/Nololiyt/NCaptchaRedis/wiki)
 
