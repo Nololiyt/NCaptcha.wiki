@@ -17,6 +17,7 @@ In this current repository:
 
 In other repositories:
 - [`NCaptchaRedis`](//github.com/Nololiyt/NCaptchaRedis/wiki)
+- [`NCaptchaAspNetCore`](//github.com/Nololiyt/NCaptchaAspNetCore/wiki)
 
 ## Third-Party Extensions
 - [Third-Party Extensions](./Third-Party-Extensions)
