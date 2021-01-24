@@ -10,4 +10,4 @@ Check the sidebar to know more.
 
 ***
 
-If you're just going to use it in ASP.NET Core and get tried of reading documents, [`NCaptchaAspNetCore`](//github.com/Nololiyt/NCaptchaAspNetCore/wiki) may help.
+If you're just trying to use it easily in ASP.NET Core and get tried of reading documents, [`NCaptchaAspNetCore`](//github.com/Nololiyt/NCaptchaAspNetCore/wiki) may help.
